@@ -1,0 +1,33 @@
+body {
+    background-color:#b8dFF0;
+    text-align: center;
+}
+
+a{
+color: #1088eb;
+}
+
+.dark-mode {
+    background-color: #1b3144;
+    color: #81abcf;
+}
+
+#inline {
+    border: solid;
+    width: auto;
+    padding: 9px;
+    border-left: 0;
+    border-right: 0;
+    border-top: 0;
+    text-align: center;
+    border-color: #326086;
+}
+
+h3 {
+text-align: center;
+}
+
+#iframe {
+    margin: auto;
+}
+
